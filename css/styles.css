@@ -1,0 +1,74 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+body {
+    background: #0f172a; /* Azul oscuro espacial */
+    color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: system-ui, sans-serif;
+    border: 1px solid #00000049;
+
+}
+
+.lab-card {
+    background: #1e293b;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 400px;
+}
+
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+button:active { transform: scale(0.95); }
+
+#item-nombre {
+    margin: 20px auto 10px auto;
+    padding: 5px 10px 7px 10px;
+}
+#btn-add {
+    margin-top: 10px;
+}
+#btn-limpiar {
+    background: #e74c3c;
+}
+input, #btn-add, #btn-limpiar, #lista-inventario li {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    border: 1px solid #00000049;
+}
+
+#lista-inventario {
+    list-style: none;
+    margin: 20px;
+    padding: 15px 0;
+    border-radius: 0.5rem;
+}
+#lista-inventario li {
+    width: 200px;
+    margin: 5px auto;
+    padding: 4px 10px;
+    text-align: left;
+    font-size: large;
+    border-radius: 0.5rem;
+}
+li.par {
+    background-color: #3f5579;
+}
+li.impar {
+    background-color: #30415d;
+}
